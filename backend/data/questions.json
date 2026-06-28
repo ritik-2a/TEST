@@ -1,0 +1,178 @@
+{
+  "software_engineering": [
+    {
+      "id": "se_001",
+      "question": "Explain the difference between a stack and a queue.",
+      "reference_answer": "A stack follows LIFO (Last In First Out) principle where elements are added and removed from the same end called the top. A queue follows FIFO (First In First Out) where elements are added at the rear and removed from the front. Stacks are used in function call management and undo operations. Queues are used in scheduling and breadth-first search.",
+      "keywords": ["LIFO", "FIFO", "stack", "queue", "top", "rear", "front", "scheduling"],
+      "difficulty": "easy",
+      "type": "technical"
+    },
+    {
+      "id": "se_002",
+      "question": "What is object-oriented programming and what are its four main pillars?",
+      "reference_answer": "Object-oriented programming (OOP) is a programming paradigm based on the concept of objects that contain data and methods. The four main pillars are: Encapsulation (bundling data and methods together, hiding internal state), Inheritance (a class deriving properties from a parent class), Polymorphism (the same interface behaving differently based on context), and Abstraction (hiding complex implementation details and exposing only necessary interfaces).",
+      "keywords": ["encapsulation", "inheritance", "polymorphism", "abstraction", "class", "object", "paradigm"],
+      "difficulty": "easy",
+      "type": "technical"
+    },
+    {
+      "id": "se_003",
+      "question": "Explain the concept of RESTful APIs and their key constraints.",
+      "reference_answer": "REST (Representational State Transfer) is an architectural style for distributed hypermedia systems. Key constraints include: Statelessness (each request contains all necessary information), Client-Server separation, Cacheability (responses must define themselves as cacheable or non-cacheable), Uniform Interface (using standard HTTP methods like GET, POST, PUT, DELETE), Layered System, and Code on Demand (optional). RESTful APIs communicate via HTTP and use JSON or XML for data exchange.",
+      "keywords": ["REST", "stateless", "client-server", "HTTP", "GET", "POST", "PUT", "DELETE", "JSON", "cacheable"],
+      "difficulty": "medium",
+      "type": "technical"
+    },
+    {
+      "id": "se_004",
+      "question": "What is the difference between SQL and NoSQL databases? When would you use each?",
+      "reference_answer": "SQL databases are relational, use structured tables with fixed schemas, and support ACID transactions. They are ideal for complex queries and structured data (e.g., financial systems). NoSQL databases are non-relational, support flexible schemas, and scale horizontally more easily. Types include document stores (MongoDB), key-value (Redis), column-family (Cassandra), and graph databases. Use NoSQL for high-volume, unstructured, or rapidly changing data, and SQL when data integrity and complex joins are required.",
+      "keywords": ["SQL", "NoSQL", "relational", "schema", "ACID", "MongoDB", "Redis", "scalability", "transactions", "document"],
+      "difficulty": "medium",
+      "type": "technical"
+    },
+    {
+      "id": "se_005",
+      "question": "Explain Big O notation and the time complexities of common sorting algorithms.",
+      "reference_answer": "Big O notation describes the upper bound of an algorithm's time or space complexity as input size grows. Common complexities: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n) linearithmic, O(n²) quadratic. Sorting algorithms: Bubble Sort O(n²), Selection Sort O(n²), Insertion Sort O(n²) best case O(n), Merge Sort O(n log n), Quick Sort average O(n log n) worst O(n²), Heap Sort O(n log n). Merge Sort and Heap Sort guarantee O(n log n) in all cases.",
+      "keywords": ["Big O", "time complexity", "O(n)", "O(n log n)", "merge sort", "quick sort", "bubble sort", "algorithm", "sorting"],
+      "difficulty": "hard",
+      "type": "technical"
+    },
+    {
+      "id": "se_006",
+      "question": "What are design patterns? Explain the Singleton and Observer patterns.",
+      "reference_answer": "Design patterns are reusable solutions to commonly occurring software design problems. The Singleton pattern ensures a class has only one instance and provides a global access point to it, useful for configuration managers or connection pools. The Observer pattern defines a one-to-many dependency between objects so when one object (subject) changes state, all its dependents (observers) are notified and updated automatically. Observer is widely used in event-driven systems and MVC architectures.",
+      "keywords": ["design patterns", "singleton", "observer", "instance", "subject", "dependency", "event-driven", "MVC"],
+      "difficulty": "hard",
+      "type": "technical"
+    }
+  ],
+  "behavioral": [
+    {
+      "id": "beh_001",
+      "question": "Tell me about a time you had to work under a tight deadline. How did you handle it?",
+      "reference_answer": "Describe a specific situation where you faced a strict deadline. Explain how you prioritized tasks, communicated with stakeholders about progress and risks, managed your time effectively, and ultimately delivered results. Highlight problem-solving, collaboration, and staying calm under pressure. Use the STAR method: Situation, Task, Action, Result.",
+      "keywords": ["deadline", "prioritized", "stakeholders", "communicated", "time management", "delivered", "collaboration", "pressure", "STAR"],
+      "difficulty": "easy",
+      "type": "behavioral"
+    },
+    {
+      "id": "beh_002",
+      "question": "Describe a situation where you had a conflict with a team member. How did you resolve it?",
+      "reference_answer": "Describe a real conflict with a colleague, focusing on professional disagreements rather than personal ones. Explain how you approached the situation by listening actively, seeking to understand their perspective, finding common ground, and working towards a mutually beneficial resolution. Highlight communication skills, empathy, and maintaining professional relationships. Show that the conflict led to a positive outcome for the team or project.",
+      "keywords": ["conflict", "resolution", "communication", "empathy", "listening", "perspective", "compromise", "professional", "team"],
+      "difficulty": "medium",
+      "type": "behavioral"
+    },
+    {
+      "id": "beh_003",
+      "question": "Give an example of a time you demonstrated leadership without having a formal leadership role.",
+      "reference_answer": "Describe a situation where you took initiative and guided others without an official leadership title. This could include mentoring a colleague, leading a project initiative, organizing a team effort, or stepping up during a crisis. Emphasize how you influenced others through expertise, communication, and motivation, and what the measurable outcome was for the team or organization.",
+      "keywords": ["leadership", "initiative", "mentor", "influence", "team", "outcome", "motivation", "communication", "organized"],
+      "difficulty": "medium",
+      "type": "behavioral"
+    },
+    {
+      "id": "beh_004",
+      "question": "Tell me about a time you failed. What did you learn from it?",
+      "reference_answer": "Be honest about a genuine failure or setback. Describe the situation, what went wrong, and take responsibility without making excuses. Most importantly, focus on what you learned from the experience and how it changed your approach going forward. Show self-awareness, growth mindset, and resilience. Employers want to see that you can handle adversity and use failures as opportunities for improvement.",
+      "keywords": ["failure", "learned", "responsibility", "growth", "resilience", "improvement", "setback", "self-awareness", "adversity"],
+      "difficulty": "medium",
+      "type": "behavioral"
+    },
+    {
+      "id": "beh_005",
+      "question": "How do you handle receiving critical feedback from a manager or peer?",
+      "reference_answer": "Explain that you approach feedback as an opportunity for growth rather than a personal attack. Describe how you listen actively without becoming defensive, ask clarifying questions to fully understand the feedback, thank the person for taking the time, and then create an actionable plan to address the areas identified. Share a specific example where feedback helped you improve your performance or skills.",
+      "keywords": ["feedback", "growth", "listen", "defensive", "clarifying", "actionable", "improve", "performance", "constructive"],
+      "difficulty": "easy",
+      "type": "behavioral"
+    }
+  ],
+  "data_science": [
+    {
+      "id": "ds_001",
+      "question": "What is the difference between supervised and unsupervised learning?",
+      "reference_answer": "Supervised learning uses labeled training data where the algorithm learns to map inputs to known outputs. Examples include classification (predicting categories) and regression (predicting continuous values). Algorithms include linear regression, decision trees, SVMs, and neural networks. Unsupervised learning works with unlabeled data to discover hidden patterns or groupings. Examples include clustering (K-means, DBSCAN) and dimensionality reduction (PCA, t-SNE). Semi-supervised learning combines both approaches.",
+      "keywords": ["supervised", "unsupervised", "labeled", "classification", "regression", "clustering", "K-means", "PCA", "neural networks", "patterns"],
+      "difficulty": "easy",
+      "type": "technical"
+    },
+    {
+      "id": "ds_002",
+      "question": "Explain overfitting and underfitting. How do you prevent overfitting?",
+      "reference_answer": "Overfitting occurs when a model learns the training data too well, including noise, resulting in poor generalization to new data. Underfitting occurs when a model is too simple to capture underlying patterns. To prevent overfitting: use cross-validation, regularization (L1/L2), dropout in neural networks, increase training data, reduce model complexity, use ensemble methods like Random Forest or Gradient Boosting, and apply early stopping during training.",
+      "keywords": ["overfitting", "underfitting", "regularization", "cross-validation", "dropout", "generalization", "ensemble", "L1", "L2", "early stopping"],
+      "difficulty": "medium",
+      "type": "technical"
+    },
+    {
+      "id": "ds_003",
+      "question": "What is the bias-variance tradeoff in machine learning?",
+      "reference_answer": "Bias is the error from incorrect assumptions in the algorithm, leading to underfitting. Variance is the sensitivity to fluctuations in training data, leading to overfitting. The bias-variance tradeoff means that decreasing bias typically increases variance and vice versa. The goal is to find the optimal balance that minimizes total error. High bias models (linear regression on complex data) are too simple. High variance models (deep decision trees) memorize training data. Regularization and ensemble methods help manage this tradeoff.",
+      "keywords": ["bias", "variance", "tradeoff", "underfitting", "overfitting", "regularization", "ensemble", "error", "complexity"],
+      "difficulty": "medium",
+      "type": "technical"
+    },
+    {
+      "id": "ds_004",
+      "question": "Explain the concept of feature engineering and why it matters.",
+      "reference_answer": "Feature engineering is the process of using domain knowledge to create, transform, or select input variables (features) that improve machine learning model performance. Techniques include: normalization and scaling, encoding categorical variables, handling missing values, creating interaction features, polynomial features, log transformations for skewed data, and dimensionality reduction. Good feature engineering can dramatically improve model accuracy and often matters more than the choice of algorithm.",
+      "keywords": ["feature engineering", "normalization", "encoding", "categorical", "missing values", "transformation", "dimensionality", "domain knowledge", "scaling"],
+      "difficulty": "hard",
+      "type": "technical"
+    },
+    {
+      "id": "ds_005",
+      "question": "What metrics would you use to evaluate a classification model, and when would you prefer each?",
+      "reference_answer": "Key classification metrics: Accuracy (proportion correct, use when classes are balanced). Precision (TP/(TP+FP), use when false positives are costly, e.g., spam detection). Recall/Sensitivity (TP/(TP+FN), use when false negatives are costly, e.g., disease detection). F1-Score (harmonic mean of precision and recall, balanced metric). AUC-ROC (area under ROC curve, evaluates overall discriminating ability). For imbalanced datasets, prefer F1, precision-recall curves, or balanced accuracy over raw accuracy.",
+      "keywords": ["accuracy", "precision", "recall", "F1", "AUC-ROC", "classification", "imbalanced", "false positive", "false negative", "confusion matrix"],
+      "difficulty": "hard",
+      "type": "technical"
+    }
+  ],
+  "hr": [
+    {
+      "id": "hr_001",
+      "question": "Why do you want to work at this company?",
+      "reference_answer": "Show genuine research and enthusiasm for the company. Reference specific aspects: the company's mission and values, recent products or initiatives you admire, the team culture or reputation, growth opportunities in the role, or how the company's work aligns with your career goals. Avoid generic answers about salary or prestige. Demonstrate that you understand what the company does and why it resonates with your professional aspirations and values.",
+      "keywords": ["mission", "values", "culture", "growth", "research", "enthusiasm", "career goals", "initiative", "contribution"],
+      "difficulty": "easy",
+      "type": "hr"
+    },
+    {
+      "id": "hr_002",
+      "question": "Where do you see yourself in five years?",
+      "reference_answer": "Give a realistic and ambitious answer that shows career planning and commitment. Describe progression within your field, skills you aim to develop, leadership or expertise you hope to build, and how the role connects to that path. Show that you are committed to growing with the company rather than using it as a temporary stepping stone. Balance ambition with realism, and tie your five-year vision to contributions you can make to the organization.",
+      "keywords": ["career", "growth", "skills", "leadership", "progression", "goals", "contribution", "committed", "ambition", "development"],
+      "difficulty": "easy",
+      "type": "hr"
+    },
+    {
+      "id": "hr_003",
+      "question": "What is your greatest professional strength and how have you applied it?",
+      "reference_answer": "Choose a strength that is relevant to the role and back it with a concrete example. Strong answers identify a specific, genuine strength (e.g., problem-solving, communication, technical expertise), provide a story that demonstrates the strength in action, quantify the impact where possible, and connect it to how that strength will benefit the team or company. Avoid clichés like 'I'm a perfectionist' without genuine substance or evidence.",
+      "keywords": ["strength", "example", "impact", "quantify", "relevant", "problem-solving", "communication", "demonstrate", "contribution"],
+      "difficulty": "easy",
+      "type": "hr"
+    },
+    {
+      "id": "hr_004",
+      "question": "How do you prioritize tasks when you have multiple competing deadlines?",
+      "reference_answer": "Describe a systematic approach to prioritization. Mention evaluating tasks by urgency and importance (Eisenhower Matrix), communicating early with stakeholders when conflicts arise, breaking large tasks into milestones, using project management tools, delegating where appropriate, and being transparent about capacity. Show that you remain calm under pressure, make data-driven decisions about priorities, and know when to escalate or renegotiate deadlines.",
+      "keywords": ["prioritization", "deadlines", "urgency", "importance", "stakeholders", "communicate", "delegate", "milestones", "systematic", "capacity"],
+      "difficulty": "medium",
+      "type": "hr"
+    },
+    {
+      "id": "hr_005",
+      "question": "How do you handle working in a team with people who have different work styles?",
+      "reference_answer": "Show adaptability and emotional intelligence. Describe how you first seek to understand different perspectives and working preferences, adapt your communication style accordingly, focus on shared team goals rather than personal preferences, use structured processes to align different styles, and give people space to work in ways that bring out their best. Provide an example where you successfully collaborated with someone with a contrasting approach, and highlight the positive outcome for the team.",
+      "keywords": ["adaptability", "communication", "collaboration", "emotional intelligence", "perspectives", "team goals", "working styles", "flexible", "diverse"],
+      "difficulty": "medium",
+      "type": "hr"
+    }
+  ]
+}

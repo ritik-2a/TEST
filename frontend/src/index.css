@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --interview-bg: #0f0520;
+  --card-glass: rgba(255, 255, 255, 0.05);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --accent: #a855f7;
+  --accent-pink: #ec4899;
+}
+
+@keyframes wave-pulse {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+
+@keyframes float-mic {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes ring-expand {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@keyframes cursor-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.wave-bar {
+  animation: wave-pulse ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.mic-glow {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+.mic-float {
+  animation: float-mic 3s ease-in-out infinite;
+}
+
+.recording-ring {
+  animation: ring-expand 1.5s ease-out infinite;
+}
+
+.cursor-blink {
+  animation: cursor-blink 1s step-end infinite;
+}
+
+.interview-bg {
+  background: radial-gradient(ellipse at 20% 50%, #2d1060 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 20%, #1a0a4e 0%, transparent 50%),
+              radial-gradient(ellipse at 60% 80%, #3b0764 0%, transparent 50%),
+              linear-gradient(135deg, #0f0520 0%, #1a0535 50%, #0f0520 100%);
+  min-height: 100vh;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-card-dark {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.filler-highlight {
+  background: rgba(251, 191, 36, 0.3);
+  color: #fbbf24;
+  border-radius: 4px;
+  padding: 0 2px;
+  font-weight: 600;
+}
+
+* {
+  font-family: 'Outfit', sans-serif;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+}
